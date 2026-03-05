@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0">
+    <title>枫车X德安通新品发布会邀请函</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: "Microsoft Yahei", sans-serif;
+            background-color: #001038;
+            overflow: hidden;
+        }
+        /* 封面页 - 1:1匹配设计稿 */
+        .cover-page {
+            width: 100vw;
+            height: 100vh;
+            background: url("https://p11-flow-imagex-download-sign.byteimg.com/tos-cn-i-a9rns2rl98/ce72b5421a4544eba6d4c9c0b6ddbc22.png~tplv-a9rns2rl98-24:720:720.png?lk3s=8e244e95&rcl=20260305113547C7F4FAD13060EA8AD954&rrcfp=8a172a1a&x-expires=1773286548&x-signature=U1AJL15xZk1D3oyfDWea1%2B1mnjA%3D") no-repeat center center;
+            background-size: 100% 100%;
+            position: relative;
+        }
+        /* 确认参加按钮 - 位置/样式精准匹配 */
+        .join-btn {
+            position: absolute;
+            bottom: 50px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 75%;
+            height: 52px;
+            background-color: #0078FF;
+            color: #FFFFFF;
+            border: none;
+            border-radius: 8px;
+            font-size: 18px;
+            font-weight: 500;
+            cursor: pointer;
+            box-shadow: 0 3px 10px rgba(0, 120, 255, 0.4);
+        }
+        .join-btn:active {
+            background-color: #0066DD;
+        }
+
+        /* 表单页 - 1:1匹配设计稿 */
+        .form-page {
+            width: 100vw;
+            height: 100vh;
+            background: url("https://p11-flow-imagex-download-sign.byteimg.com/tos-cn-i-a9rns2rl98/85873d674322491199009443d30fc124.png~tplv-a9rns2rl98-24:720:720.png?lk3s=8e244e95&rcl=20260305113547C7F4FAD13060EA8AD954&rrcfp=8a172a1a&x-expires=1773286548&x-signature=ubQ4uEMj1LZnz%2BBlKeLa%2BJRXGLM%3D") no-repeat center center;
+            background-size: 100% 100%;
+            position: relative;
+            display: none;
+        }
+        /* 表单容器 - 完全贴合设计稿白色卡片 */
+        .form-container {
+            width: 82%;
+            background-color: #FFFFFF;
+            border-radius: 12px;
+            padding: 28px 22px;
+            margin: 0 auto;
+            position: absolute;
+            top: 75px;
+            left: 50%;
+            transform: translateX(-50%);
+        }
+        /* 表单项 - 像素级匹配设计稿 */
+        .form-item {
+            margin-bottom: 22px;
+        }
+        .form-item label {
+            display: block;
+            font-size: 18px;
+            color: #333333;
+            margin-bottom: 8px;
+            font-weight: 500;
+        }
+        .form-item input[type="text"],
+        .form-item input[type="tel"] {
+            width: 100%;
+            height: 40px;
+            border: 1px solid #CCCCCC;
+            border-radius: 4px;
+            padding: 0 10px;
+            font-size: 16px;
+            background-color: #FFFFFF;
+        }
+        /* 单选框 - 匹配设计稿样式 */
+        .radio-group {
+            display: flex;
+            gap: 28px;
+            margin-top: 8px;
+        }
+        .radio-group label {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            margin-bottom: 0;
+            cursor: pointer;
+        }
+        .radio-group input[type="radio"] {
+            width: 18px;
+            height: 18px;
+            accent-color: #0078FF;
+        }
+        /* 参加人数下拉框 - 匹配设计稿输入框 */
+        .select-box {
+            width: 100%;
+            height: 40px;
+            border: 1px solid #CCCCCC;
+            border-radius: 4px;
+            padding: 0 10px;
+            font-size: 16px;
+            background-color: #FFFFFF;
+            appearance: none;
+            background-image: url("data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 24 24' fill='none' stroke='%23666' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M6 9l6 6 6-6'/%3E%3C/svg%3E");
+            background-repeat: no-repeat;
+            background-position: right 10px center;
+            background-size: 16px;
+        }
+        /* 备注文本框 - 匹配设计稿 */
+        .textarea {
+            width: 100%;
+            min-height: 100px;
+            border: 1px solid #CCCCCC;
+            border-radius: 4px;
+            padding: 10px;
+            font-size: 16px;
+            resize: none;
+            background-color: #FFFFFF;
+        }
+        /* 确认提交按钮 - 匹配设计稿风格 */
+        .submit-btn {
+            width: 100%;
+            height: 52px;
+            background-color: #0078FF;
+            color: #FFFFFF;
+            border: none;
+            border-radius: 8px;
+            font-size: 18px;
+            font-weight: 500;
+            cursor: pointer;
+            margin-top: 12px;
+            box-shadow: 0 3px 10px rgba(0, 120, 255, 0.4);
+        }
+        .submit-btn:active {
+            background-color: #0066DD;
+        }
+        /* 提交成功弹窗 */
+        .modal {
+            position: fixed;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            background-color: #FFFFFF;
+            padding: 25px 35px;
+            border-radius: 12px;
+            font-size: 18px;
+            color: #333;
+            box-shadow: 0 4px 16px rgba(0, 0, 0, 0.2);
+            display: none;
+            z-index: 999;
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+    <!-- 封面页 -->
+    <div class="cover-page" id="coverPage">
+        <button class="join-btn" id="joinBtn">确认参加</button>
+    </div>
+
+    <!-- 表单页 -->
+    <div class="form-page" id="formPage">
+        <div class="form-container">
+            <div class="form-item">
+                <label for="name">姓名</label>
+                <input type="text" id="name" placeholder="请输入您的姓名">
+            </div>
+            <div class="form-item">
+                <label for="phone">电话</label>
+                <input type="tel" id="phone" placeholder="请输入您的手机号码">
+            </div>
+            <div class="form-item">
+                <label>是否参加</label>
+                <div class="radio-group">
+                    <label>
+                        <input type="radio" name="isJoin" value="是"> 是
+                    </label>
+                    <label>
+                        <input type="radio" name="isJoin" value="否"> 否
+                    </label>
+                </div>
+            </div>
+            <div class="form-item">
+                <label for="peopleNum">参加人数</label>
+                <select class="select-box" id="peopleNum">
+                    <option value="">请选择参加人数</option>
+                    <option value="1">1人</option>
+                    <option value="2">2人</option>
+                    <option value="3">3人</option>
+                    <option value="4">4人</option>
+                </select>
+            </div>
+            <div class="form-item">
+                <label for="remark">备注</label>
+                <textarea class="textarea" id="remark" placeholder="请输入备注信息（选填）"></textarea>
+            </div>
+            <button class="submit-btn" id="submitBtn">确认提交</button>
+        </div>
+    </div>
+
+    <!-- 提交成功弹窗 -->
+    <div class="modal" id="modal">提交成功！我们会尽快与您联系。</div>
+
+    <script>
+        // 核心交互逻辑
+        const coverPage = document.getElementById('coverPage');
+        const formPage = document.getElementById('formPage');
+        const joinBtn = document.getElementById('joinBtn');
+        const submitBtn = document.getElementById('submitBtn');
+        const modal = document.getElementById('modal');
+
+        // 确认参加 - 跳转表单页
+        joinBtn.addEventListener('click', () => {
+            coverPage.style.display = 'none';
+            formPage.style.display = 'block';
+        });
+
+        // 提交表单（带严格验证）
+        submitBtn.addEventListener('click', () => {
+            const name = document.getElementById('name').value.trim();
+            const phone = document.getElementById('phone').value.trim();
+            const isJoin = document.querySelector('input[name="isJoin"]:checked')?.value;
+            const peopleNum = document.getElementById('peopleNum').value;
+
+            // 验证规则
+            if (!name) {
+                alert('请输入您的姓名');
+                return;
+            }
+            if (!/^1[3-9]\d{9}$/.test(phone)) {
+                alert('请输入正确的11位手机号码');
+                return;
+            }
+            if (!isJoin) {
+                alert('请选择是否参加');
+                return;
+            }
+            if (isJoin === '是' && !peopleNum) {
+                alert('请选择参加人数');
+                return;
+            }
+
+            // 提交成功反馈
+            modal.style.display = 'block';
+            setTimeout(() => {
+                modal.style.display = 'none';
+                // 重置表单
+                document.getElementById('name').value = '';
+                document.getElementById('phone').value = '';
+                document.querySelectorAll('input[name="isJoin"]').forEach(radio => radio.checked = false);
+                document.getElementById('peopleNum').value = '';
+                document.getElementById('remark').value = '';
+            }, 2000);
+
+            // 如需对接后端，取消下面注释并替换接口地址
+            /*
+            fetch('https://你的后端接口地址', {
+                method: 'POST',
+                headers: { 'Content-Type': 'application/json' },
+                body: JSON.stringify({
+                    name, phone, isJoin, peopleNum: isJoin === '是' ? peopleNum : '0',
+                    remark: document.getElementById('remark').value.trim()
+                })
+            }).then(res => res.json()).then(data => {
+                if (data.success) {
+                    modal.textContent = '提交成功！我们会尽快与您联系。';
+                    modal.style.display = 'block';
+                } else {
+                    alert('提交失败：' + data.msg || '请稍后重试');
+                }
+            }).catch(() => alert('网络异常，请检查网络后重试'));
+            */
+        });
+    </script>
+</body>
+</html>
